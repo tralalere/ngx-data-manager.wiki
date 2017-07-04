@@ -1,6 +1,6 @@
 # Data Manager documentation
 
 1. [[Purpose of the module|purpose]]
-1. [[Configuration|configuration]]
-2. [[Available interfaces|available-interfaces]]
-3. [[API|api]]
+2. [[Configuration|configuration]]
+3. [[Available interfaces|available-interfaces]]
+4. [[API|api]]
